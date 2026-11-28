@@ -1,0 +1,6 @@
+{
+  "name": "Sinners Worldwide",
+  "description": "Sinners – premium men's clothing brand combining tradition, modern design, and quality craftsmanship for timeless style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
